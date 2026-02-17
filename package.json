@@ -8,7 +8,8 @@
     "dev": "node --watch src/index.js",
     "test:sheets": "node scripts/test-sheets.js",
     "test:whatsapp": "node scripts/test-whatsapp.js",
-    "report:now": "node scripts/manual-report.js"
+    "report:now": "node scripts/manual-report.js",
+    "expenses": "node scripts/view-expenses.js"
   },
   "engines": {
     "node": ">=18.0.0"
